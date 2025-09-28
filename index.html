@@ -1,0 +1,792 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Beena Anam | Frontend Developer Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- Header -->
+    <header>
+      <nav class="navbar">
+        <div class="logo">
+          <i class="fas fa-code"></i>
+          <span>BeenaAnam</span>
+        </div>
+        <div
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-label="Toggle navigation"
+        >
+          <i class="fas fa-bars"></i>
+        </div>
+        <ul class="nav-links" id="nav-links">
+          <li><a href="#home" class="active">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#certificate">Certificate</a></li>
+          <li><a href="#testimonials">Testimonials</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- Hero -->
+    <section id="home" class="hero">
+      <div class="hero-content">
+        <h1 class="typing">Hello, I'm <span>Beena Anam</span></h1>
+        <p class="fade-text">Frontend Developer | UI Designer | Freelancer</p>
+        <p class="fade-text">
+          Frontend Developer with strong expertise in HTML, CSS, JavaScript, and
+          Bootstrap. Skilled in creating responsive, user-friendly websites with
+          a focus on performance and design.
+        </p>
+        <div class="hero-btns">
+          <a href="#projects" class="btn fade-text">View My Work</a>
+          <a href="#contact" class="btn btn-outline fade-text">Get In Touch</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="about section-hidden">
+      <div class="container">
+        <h2>About Me</h2>
+        <p>
+          Hi, I'm <strong>Beena Anam</strong>, a passionate
+          <span>Front-End Developer</span> from Karachi, Pakistan.
+        </p>
+        <p>
+          Skilled in <strong>HTML, CSS, JavaScript, Bootstrap, React</strong>,
+          and currently exploring <strong>Next.js</strong>. I create responsive
+          landing pages, portfolio websites, and interactive apps. I've also
+          tutored web development for 3 years.
+        </p>
+        <p>
+          I love learning new technologies, exploring UI/UX, and building
+          projects that improve user experiences.
+        </p>
+        <a
+          href="https://beenaanam.github.io/BeenaAnam-Resume/"
+          class="btn"
+          target="_blank"
+          rel="noopener noreferrer"
+          >View Resume</a
+        >
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="skills section-hidden">
+      <div class="container">
+        <h2>My Skills</h2>
+        <div class="skills-container">
+          <div class="skill-category">
+            <h3><i class="fas fa-laptop-code"></i> Frontend</h3>
+            <div class="skill">
+              <div class="skill-info">
+                <span class="skill-name">HTML</span>
+                <span class="skill-percentage">90%</span>
+              </div>
+              <div class="progress">
+                <div class="progress-bar html" data-width="90%"></div>
+              </div>
+            </div>
+            <div class="skill">
+              <div class="skill-info">
+                <span class="skill-name">CSS</span>
+                <span class="skill-percentage">85%</span>
+              </div>
+              <div class="progress">
+                <div class="progress-bar css" data-width="85%"></div>
+              </div>
+            </div>
+            <div class="skill">
+              <div class="skill-info">
+                <span class="skill-name">JavaScript</span>
+                <span class="skill-percentage">80%</span>
+              </div>
+              <div class="progress">
+                <div class="progress-bar js" data-width="80%"></div>
+              </div>
+            </div>
+            <div class="skill">
+              <div class="skill-info">
+                <span class="skill-name">React</span>
+                <span class="skill-percentage">75%</span>
+              </div>
+              <div class="progress">
+                <div class="progress-bar react" data-width="75%"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="skill-category">
+            <h3><i class="fas fa-tools"></i> Tools & Frameworks</h3>
+            <div class="skill">
+              <div class="skill-info">
+                <span class="skill-name">Bootstrap</span>
+                <span class="skill-percentage">85%</span>
+              </div>
+              <div class="progress">
+                <div class="progress-bar bootstrap" data-width="85%"></div>
+              </div>
+            </div>
+            <div class="skill">
+              <div class="skill-info">
+                <span class="skill-name">Next.js</span>
+                <span class="skill-percentage">65%</span>
+              </div>
+              <div class="progress">
+                <div class="progress-bar nextjs" data-width="65%"></div>
+              </div>
+            </div>
+            <div class="skill">
+              <div class="skill-info">
+                <span class="skill-name">Git</span>
+                <span class="skill-percentage">80%</span>
+              </div>
+              <div class="progress">
+                <div class="progress-bar git" data-width="80%"></div>
+              </div>
+            </div>
+            <div class="skill">
+              <div class="skill-info">
+                <span class="skill-name">Responsive Design</span>
+                <span class="skill-percentage">90%</span>
+              </div>
+              <div class="progress">
+                <div class="progress-bar responsive" data-width="90%"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="services section-hidden">
+      <div class="container">
+        <h2>Services</h2>
+        <div class="service-grid">
+          <div class="service-card">
+            <i class="fas fa-paint-brush"></i>
+            <h3>Web Design</h3>
+            <p>
+              Beautiful, modern, and responsive designs that captivate your
+              audience and reflect your brand identity.
+            </p>
+          </div>
+          <div class="service-card">
+            <i class="fas fa-code"></i>
+            <h3>Development</h3>
+            <p>
+              Clean, optimized frontend code using the latest technologies and
+              best practices.
+            </p>
+          </div>
+          <div class="service-card">
+            <i class="fas fa-search"></i>
+            <h3>SEO Optimization</h3>
+            <p>
+              Optimized websites to rank higher in search results and attract
+              more organic traffic.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="projects section-hidden">
+      <div class="container">
+        <h2>Projects</h2>
+        <div class="project-filters">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="javascript">
+            JavaScript
+          </button>
+          <button class="filter-btn" data-filter="react">React</button>
+          <button class="filter-btn" data-filter="bootstrap">Bootstrap</button>
+        </div>
+        <div class="project-grid">
+          <!-- 1.Digital Clock  -->
+          <div class="project-card" data-category="javascript">
+            <div class="project-img">
+              <img
+                src="./images/digital-clock.jpg"
+                alt="Screenshot of Digital Clock project"
+              />
+            </div>
+            <div class="project-content">
+              <h3>Digital Clock</h3>
+              <p>
+                A responsive Digital Clock website clone with modern design and
+                layout.
+              </p>
+              <div class="project-links">
+                <a
+                  href="https://beenaanam.github.io/Digital-Clock/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >Live Demo</a
+                >
+                <a
+                  href="https://github.com/BeenaAnam/Digital-Clock.git"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >GitHub Code</a
+                >
+              </div>
+            </div>
+          </div>
+        
+          <!-- 2. ID Card Generator -->
+          <div class="project-card" data-category="javascript">
+            <div class="project-img">
+              <img
+                src="./images/id-card-gene.jpg"
+                alt="Screenshot of ID Card Generator project"
+              />
+            </div>
+            <div class="project-content">
+              <h3>ID Card Generator</h3>
+              <p>
+                An application to generate professional ID cards with custom
+                information.
+              </p>
+              <div class="project-links">
+                <a
+                  href="https://beenaanam.github.io/id-card-generator/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >Live Demo</a
+                >
+                <a
+                  href="https://github.com/BeenaAnam/id-card-generator.git"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >GitHub Code</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <!-- 3. Password Generator -->
+          <div class="project-card" data-category="javascript">
+            <div class="project-img">
+              <img
+                src="./images/assignment.jpg"
+                alt="Screenshot of Password Generator project"
+              />
+            </div>
+            <div class="project-content">
+              <h3>Password Generator</h3>
+              <p>
+                A secure tool to generate strong, random passwords with
+                customizable options.
+              </p>
+              <div class="project-links">
+                <a
+                  href="https://beenaanam.github.io/password-generator/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >Live Demo</a
+                >
+                <a
+                  href="https://github.com/BeenaAnam/password-generator"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >GitHub Code</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <!-- 4. Stop Watch -->
+          <div class="project-card" data-category="javascript">
+            <div class="project-img">
+              <img
+                src="./images/stop-watch.jpg"
+                alt="Screenshot of Stop Watch project"
+              />
+            </div>
+            <div class="project-content">
+              <h3>Stop Watch</h3>
+              <p>
+                A precise stopwatch application with lap timing functionality.
+              </p>
+              <div class="project-links">
+                <a
+                  href="https://beenaanam.github.io/Stop-Watch/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >Live Demo</a
+                >
+                <a
+                  href="https://github.com/BeenaAnam/Stop-Watch"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >GitHub Code</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <!-- 5. Counter App -->
+          <div class="project-card" data-category="javascript">
+            <div class="project-img">
+              <img
+                src="./images/Counter-App.jpg"
+                alt="Screenshot of Counter App project"
+              />
+            </div>
+            <div class="project-content">
+              <h3>Counter App</h3>
+              <p>
+                A simple yet functional counter application with
+                increment/decrement features.
+              </p>
+              <div class="project-links">
+                <a
+                  href="https://beenaanam.github.io/counter-app/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >Live Demo</a
+                >
+                <a
+                  href="https://github.com/BeenaAnam/counter-app"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >GitHub Code</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <!-- 6. Result Calculator -->
+          <div class="project-card" data-category="javascript">
+            <div class="project-img">
+              <img
+                src="./images/resultCalculator.jpg"
+                alt="Screenshot of Result Calculator project"
+              />
+            </div>
+            <div class="project-content">
+              <h3>Result Calculator</h3>
+              <p>
+                Calculate and analyze academic results with this intuitive
+                calculator.
+              </p>
+              <div class="project-links">
+                <a
+                  href="https://beenaanam.github.io/Result-calculator/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >Live Demo</a
+                >
+                <a
+                  href="https://github.com/BeenaAnam/Result-calculator"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >GitHub Code</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <!-- 7. Form Validation -->
+          <div class="project-card hidden" data-category="javascript">
+            <div class="project-img">
+              <img
+                src="./images/form-validation.jpg"
+                alt="Screenshot of Form Validation project"
+              />
+            </div>
+            <div class="project-content">
+              <h3>Form Validation</h3>
+              <p>
+                Client-side form validation with real-time feedback and error
+                handling.
+              </p>
+              <div class="project-links">
+                <a
+                  href="https://beenaanam.github.io/Form-validatio/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >Live Demo</a
+                >
+                <a
+                  href="https://github.com/BeenaAnam/Form-validatio.git"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >GitHub Code</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <!-- 8. QR Code Generator -->
+          <div class="project-card hidden" data-category="javascript">
+            <div class="project-img">
+              <img
+                src="./images/QR-code-gene.jpg"
+                alt="Screenshot of QR Code Generator project"
+              />
+            </div>
+            <div class="project-content">
+              <h3>QR Code Generator</h3>
+              <p>
+                Generate QR codes from text or URLs with customizable design
+                options.
+              </p>
+              <div class="project-links">
+                <a
+                  href="https://beenaanam.github.io/QR-code-generator/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >Live Demo</a
+                >
+                <a
+                  href="https://github.com/BeenaAnam/QR-code-generator"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >GitHub Code</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <!-- 9. Rock Paper Scissors -->
+          <div class="project-card hidden" data-category="javascript">
+            <div class="project-img">
+              <img
+                src="./images/R-P-S.jpg"
+                alt="Screenshot of Rock Paper Scissors game"
+              />
+            </div>
+            <div class="project-content">
+              <h3>Rock Paper Scissors</h3>
+              <p>
+                Classic game with interactive UI and score tracking
+                functionality.
+              </p>
+              <div class="project-links">
+                <a
+                  href="https://beenaanam.github.io/R-P-S-Game/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >Live Demo</a
+                >
+                <a
+                  href="https://github.com/BeenaAnam/R-P-S-Game"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >GitHub Code</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <!-- 10. Random Quotes Generator -->
+          <div class="project-card hidden" data-category="javascript">
+            <div class="project-img">
+              <img
+                src="./images/random-quotes.jpg"
+                alt="Screenshot of Random Quotes Generator project"
+              />
+            </div>
+            <div class="project-content">
+              <h3>Random Quotes Generator</h3>
+              <p>
+                Get inspired with random motivational quotes and sharing
+                capabilities.
+              </p>
+              <div class="project-links">
+                <a
+                  href="https://beenaanam.github.io/Random-Quotes/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >Live Demo</a
+                >
+                <a
+                  href="https://github.com/BeenaAnam/Random-Quotes"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >GitHub Code</a
+                >
+              </div>
+            </div>
+          </div>
+          <!-- 11. Dawn Newspaper -->
+          <div class="project-card" data-category="javascript">
+            <div class="project-img">
+              <img
+                src="./images/dawn-newspaper.jpg"
+                alt="Screenshot of Dawn Newspaper project"
+              />
+            </div>
+            <div class="project-content">
+              <h3>Dawn Newspaper</h3>
+              <p>
+                A responsive newspaper website clone with modern design and
+                layout.
+              </p>
+              <div class="project-links">
+                <a
+                  href="https://beenaanam.github.io/Dawn-newspaper/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >Live Demo</a
+                >
+                <a
+                  href="https://github.com/BeenaAnam/Dawn-newspaper"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >GitHub Code</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <!-- 11. Bootstrap E-commerce Website -->
+          <div class="project-card hidden" data-category="bootstrap">
+            <div class="project-img">
+              <img
+                src="./images/bootStrap-clone.jpg"
+                alt="Screenshot of Bootstrap E-commerce Website project"
+              />
+            </div>
+            <div class="project-content">
+              <h3>Bootstrap E-commerce Website</h3>
+              <p>Responsive e-commerce site built with Bootstrap framework.</p>
+              <div class="project-links">
+                <a
+                  href="https://beenaanam.github.io/Bootstrap-Ecommerce-Website/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >Live Demo</a
+                >
+                <a
+                  href="https://github.com/BeenaAnam/Bootstrap-Ecommerce-Website"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >GitHub Code</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <!-- 12. Travel Landing Page -->
+          <div class="project-card hidden" data-category="bootstrap">
+            <div class="project-img">
+              <img
+                src="./images/traval landing page.jpg"
+                alt="Screenshot of Travel Landing Page project"
+              />
+            </div>
+            <div class="project-content">
+              <h3>Travel Landing Page</h3>
+              <p>
+                Beautiful travel website with destination showcases and booking
+                features.
+              </p>
+              <div class="project-links">
+                <a
+                  href="https://beenaanam.github.io/Travel-Website/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >Live Demo</a
+                >
+                <a
+                  href="https://github.com/BeenaAnam/Travel-Website"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >GitHub Code</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <!-- 13. Hackathon Project -->
+          <div class="project-card hidden" data-category="bootstrap">
+            <div class="project-img">
+              <video controls poster="./images/smit-hackathon.png">
+                <source src="./images/SMIT Hackathon.mp4" type="video/mp4" />
+                Your browser does not support the video tag.
+              </video>
+            </div>
+            <div class="project-content">
+              <h3>Nexcent Website (Hackathon)</h3>
+              <p>
+                Winning hackathon project - a complete business website with
+                modern features.
+              </p>
+              <div class="project-links">
+                <a
+                  href="https://beenaanam.github.io/Hackathon/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >Live Demo</a
+                >
+                <a
+                  href="https://github.com/BeenaAnam/Hackathon"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >GitHub Code</a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="load-more-container">
+          <button id="loadMore" class="btn">Load More Projects</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certificate -->
+    <section id="certificate" class="certificate section-hidden">
+      <div class="container">
+        <h2>Certificate</h2>
+        <div class="certificate-container">
+          <img
+            src="./images/certificate.jpg"
+            alt="Certificate"
+            class="certificate-img"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="testimonials" class="testimonials section-hidden">
+      <div class="container">
+        <h2>Testimonials</h2>
+        <div class="testimonial-grid">
+          <div class="testimonial-card">
+            <p>
+              "Beena has a strong eye for detail and creates modern, responsive
+              websites. Her dedication to learning and implementing new
+              technologies is impressive."
+            </p>
+            <h4>- Hafsa Nadeem (Mentor)</h4>
+          </div>
+          <div class="testimonial-card">
+            <p>
+              "Delivered a professional portfolio website quickly and exceeded
+              my expectations. Highly recommended for web development projects!"
+            </p>
+            <h4>- Subhana Saman (Client)</h4>
+          </div>
+          <div class="testimonial-card">
+            <p>
+              "Creative, reliable, and always eager to learn new technologies. A
+              valuable team member who consistently delivers quality work."
+            </p>
+            <h4>- Team Members</h4>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="contact section-hidden">
+      <div class="container">
+        <h2>Contact Me</h2>
+        <div class="contact-container">
+          <div class="contact-info">
+            <div class="contact-item">
+              <i class="fas fa-envelope"></i>
+              <div>
+                <h3>Email</h3>
+                <p>beenaanum@gmail.com</p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <i class="fas fa-map-marker-alt"></i>
+              <div>
+                <h3>Location</h3>
+                <p>Karachi, Pakistan</p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <i class="fas fa-phone"></i>
+              <div>
+                <h3>Phone</h3>
+                <p>+92 XXX XXXXXXX</p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <i class="fas fa-clock"></i>
+              <div>
+                <h3>Availability</h3>
+                <p>Mon - Fri, 9:00 AM - 6:00 PM</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-form">
+            <form id="contactForm">
+              <div class="form-group">
+                <label for="name">Your Name</label>
+                <input type="text" id="name" class="form-control" required />
+              </div>
+              <div class="form-group">
+                <label for="email">Your Email</label>
+                <input type="email" id="email" class="form-control" required />
+              </div>
+              <div class="form-group">
+                <label for="subject">Subject</label>
+                <input type="text" id="subject" class="form-control" required />
+              </div>
+              <div class="form-group">
+                <label for="message">Your Message</label>
+                <textarea id="message" class="form-control" required></textarea>
+              </div>
+              <button type="submit" class="btn">Send Message</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <div class="container">
+        <div class="social-links">
+          <a
+            href="https://www.linkedin.com/in/beena-anum-2b2963254/"
+            target="_blank"
+            ><i class="fab fa-linkedin-in"></i
+          ></a>
+          <a href="https://github.com/BeenaAnam" target="_blank"
+            ><i class="fab fa-github"></i
+          ></a>
+          <a href="https://discord.com/users/your-discord-id" target="_blank"
+            ><i class="fab fa-discord"></i
+          ></a>
+          <a href="https://twitter.com/yourusername" target="_blank"
+            ><i class="fab fa-twitter"></i
+          ></a>
+        </div>
+        <p class="copyright">© 2025 Beena Anam | All Rights Reserved</p>
+      </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <div class="back-to-top" id="backToTop">
+      <i class="fas fa-chevron-up"></i>
+    </div>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
